@@ -1,0 +1,27 @@
+<!DOCTYPE html> 
+<html lang="pl"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z39_ponomarenko</title>
+    </head>
+    <h1 style="color: green">Menu</h1>
+    <br><br>
+    <h1 style="color: red">1- Czerwony</h1>
+    <br>
+    <h1 style="color: blue">2- Niebieski</h1>
+    <br>
+    <input type="button" name="Ponomarenko" value="Oblicz" onclick="fun_kow()" /> 
+  <script> 
+    function fun_kow() { 
+      var x_pon = prompt("Podaj kolor", ""); 
+        if(x_pon == 1 || x_pon.toLowerCase() == "czerwony") { 
+  document.write('<h1 style="color: red;">wczytałeś kolor czerwony</h1><br />');
+        }
+        else if(x_pon == 2 || x_pon.toLowerCase() == "niebieski") { 
+  document.write('<h6 style="color: blue;">wczytałeś kolor niebieski</h6><br />'); 
+  } 
+  } 
+ </script> 
+</body>
+</html>
