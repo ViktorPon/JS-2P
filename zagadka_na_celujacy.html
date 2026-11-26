@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html lang="pl"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z39_ponomarenko</title>
+    </head>
+    <script>
+      var counter=0;
+      var odp=Math.random()*100;
+      odp=parseInt(odp);
+      var x_pon;
+       function init() {
+        x_pon=prompt("Podaj liczbę od 1 do 100");
+        x_pon=parseInt(x_pon);
+        counter++;
+        if(x_pon==odp) {
+          document.write('<h1 style="color: green;">Brawo! Wczytałeś liczbę: '+x_pon+'</h1>&nbsp;&nbsp');
+          document.write('<h2 style="color: green;">Liczba prób: '+counter+'</h2>&nbsp;&nbsp');
+        }
+        else if(x_pon<odp) {
+          document.write('<h3 style="color: red;">Wczytałeś liczbę: '+x_pon+' jest za mała</h3>&nbsp;&nbsp');
+
+        } 
+        else if(x_pon>odp) {
+          document.write('<h3 style="color: blue;">Wczytałeś liczbę: '+x_pon+' jest za duża</h3>&nbsp;&nbsp');
+        }
+  
+        document.write('<input type="button" name="Ponomarenko" value="Oblicz" onclick="init()" />');
+      }
+    </script> 
+    <input type="button" name="Ponomarenko" value="Oblicz" onclick="init()" />
+
+</body>
+</html>
